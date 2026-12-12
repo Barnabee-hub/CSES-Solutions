@@ -1,51 +1,76 @@
-# [Static Range Sum Queries](https://cses.fi/problemset/task/1646)
-**Category:** Range Queries
+# CSES Solutions
 
-- Time limit: 1.00 s
-- Memory limit: 512 MB
+Solutions to problems from the [CSES Problem Set](https://cses.fi/problemset/), organized below by problem category. Each link opens the solution file in this repository.
 
-Given an array of n integers, your task is to process q queries of the form: what is the sum of values in range [a,b]?
+Solutions are currently kept in the repository root rather than in category folders. There are 47 solutions: 46 written in C++ and one in C.
 
+## Introductory Problems
 
-## Input
+- [Bit Strings](Bit_Strings.cpp)
+- [Increasing Array](Increasing_Array.cpp)
+- [Missing Number](Missing_Number.cpp)
+- [Permutations](Permutations.cpp)
+- [Repetitions](Repetitions.c)
+- [Weird Algorithm](Weird_Algorithm.cpp)
 
-The first input line has two integers n and q: the number of values and queries.
+## Sorting and Searching
 
-The second line has n integers x_1,x_2,\dots,x_n: the array values.
+- [Collecting Numbers](Collecting_Numbers.cpp)
+- [Concert Tickets](Concert_Tickets.cpp)
+- [Distinct Numbers](Distinct_Numbers.cpp)
+- [Factory Machines](Factory_Machines.cpp)
+- [Ferris Wheel](Ferris_Wheel.cpp)
+- [Maximum Subarray Sum](Maximum_Subarray_Sum.cpp)
+- [Movie Festival](Movie_Festival.cpp)
+- [Restaurant Customers](Restaurant_Customers.cpp)
+- [Stick Lengths](Stick_Lengths.cpp)
+- [Sum of Two Values](Sum_of_Two_Values.cpp)
+- [Towers](Towers.cpp)
 
-Finally, there are q lines describing the queries. Each line has two integers a and b: what is the sum of values in range [a,b]?
+## Dynamic Programming
 
+- [Coin Combinations I](Coin_Combinations_I.cpp)
+- [Coin Combinations II](Coin_Combinations_II.cpp)
+- [Dice Combinations](Dice_Combinations.cpp)
+- [Edit Distance](Edit_Distance.cpp)
+- [Increasing Subsequence](Increasing_Subsequence.cpp)
+- [Longest Common Subsequence](Longest_Common_Subsequence.cpp)
+- [Minimizing Coins](Minimizing_Coins.cpp)
+- [Money Sums](Money_Sums.cpp)
+- [Removal Game](Removal_Game.cpp)
+- [Removing Digits](Removing_Digits.cpp)
 
-## Output
+## Graph Algorithms
 
-Print the result of each query.
+- [Counting Rooms](Counting_Rooms.cpp)
+- [Longest Flight Route](Longest_Flight_Route.cpp)
+- [Planets and Kingdoms](Planets_and_Kingdoms.cpp)
+- [Road Construction](Road_Construction.cpp)
+- [Road Reparation](Road_Reparation.cpp)
+- [Round Trip](Round_Trip.cpp)
+- [Shortest Routes I](Shortest_Routes_I.cpp)
 
+## Range Queries
 
-## Constraints
+- [Dynamic Range Minimum Queries](Dynamic_Range_Minimum_Queries.cpp)
+- [Dynamic Range Sum Queries](Dynamic_Range_Sum_Queries.cpp)
+- [Forest Queries](Forest_Queries.cpp)
+- [Hotel Queries](Hotel_Queries.cpp)
+- [Range Update Queries](Range_Update_Queries.cpp)
+- [Static Range Sum Queries](Static_Range_Sum_Queries.cpp)
 
-- 1 \le n,q \le 2 \cdot 10^5
-- 1 \le x_i \le 10^9
-- 1 \le a \le b \le n
+## Tree Algorithms
 
+- [Company Queries II](Company_Queries_II.cpp)
+- [Subordinates](Subordinates.cpp)
+- [Tree Diameter](Tree_Diameter.cpp)
+- [Tree Distances I](Tree_Distances_I.cpp)
 
-## Example
+## Mathematics
 
-Input:
+- [Creating Strings II](Creating_Strings_II.cpp)
+- [Sum of Divisors](Sum_of_Divisors.cpp)
 
-```
-8 4
-3 2 4 5 1 1 5 3
-2 4
-5 6
-1 8
-3 3
-```
+## Interactive Problems
 
-Output:
-
-```
-11
-2
-24
-4
-```
+- [Hidden Integer](Hidden_Integer.cpp)
